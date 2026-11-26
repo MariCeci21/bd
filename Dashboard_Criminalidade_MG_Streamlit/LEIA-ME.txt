@@ -1,0 +1,17 @@
+# Dashboard de Criminalidade em Minas Gerais — Streamlit
+
+## Como executar
+1. Instale Python 3.10 ou superior.
+2. Abra o terminal na pasta do projeto.
+3. Execute: `pip install -r requirements.txt`
+4. Execute: `streamlit run app.py`
+
+O navegador abrirá o dashboard automaticamente.
+
+## Publicar no Streamlit Community Cloud
+1. Crie um repositório no GitHub e envie os três arquivos: `app.py`, `requirements.txt` e `crimes_violentos_2025_tratado.csv`.
+2. Entre em https://share.streamlit.io/ e conecte sua conta GitHub.
+3. Escolha o repositório e selecione `app.py` como arquivo principal.
+4. Clique em Deploy.
+
+O dashboard usa a base tratada fornecida pelo grupo. Não substitui a análise de contexto: os números são registros, não taxas populacionais nem explicações causais.
